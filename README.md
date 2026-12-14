@@ -23,4 +23,4 @@ Synthwave, darksynth, orchestral.
 
 ### Contact
 
-[Telegram](https://t.me/mitolist) · [Email](mailto:bazykinakim@gmail.com) · [LinkedIn](https://linkedin.com/in/akim-bazykin) · [Habr](https://habr.com/ru/users/JustLonelyDog/)
+[Telegram](https://t.me/mitolist) · [Email](mailto:bazykinakim@gmail.com) · [LinkedIn](https://linkedin.com/in/akim-bazykin) · [Habr](https://habr.com/ru/users/JustLonelyDog/) · [Boosty](https://boosty.to/psinadev/donate)
